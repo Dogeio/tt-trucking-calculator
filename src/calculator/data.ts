@@ -11199,6 +11199,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     trailerswb: {
         name: 'MK1',
         id: 'trailerswb',
+        vrpName: 'Pup Trailer (MK1) (trailerswb)',
         positions: [],
         size: 400,
         fee: 0,
@@ -11209,6 +11210,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     trailerlogs2: {
         name: 'MK3',
         id: 'trailerlogs2',
+        vrpName: 'Log Trailer (MK3) (trailerlogs2)',
         positions: [],
         size: 600,
         fee: 0,
@@ -11219,6 +11221,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     botdumptr: {
         name: 'MK4',
         id: 'botdumptr',
+        vrpName: 'Bottom Dump Trailer (MK4) (botdumptr)',
         positions: [],
         size: 775,
         fee: 0,
@@ -11229,6 +11232,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     drybulktr: {
         name: 'MK5',
         id: 'drybulktr',
+        vrpName: 'Dry Bulk Trailer (MK5) (drybulktr)',
         positions: [],
         size: 1000,
         fee: 0,
@@ -11239,6 +11243,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     dumptr: {
         name: 'MK6',
         id: 'dumptr',
+        vrpName: 'Dump Trailer (MK6) (dumptr)',
         positions: [],
         size: 1500,
         fee: 0,
@@ -11249,6 +11254,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     docktrailer2: {
         name: 'MK7',
         id: 'docktrailer2',
+        vrpName: 'Container Trailer (MK7) (docktrailer2)',
         positions: [],
         size: 2200,
         fee: 0,
@@ -11259,6 +11265,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     docktrailer: {
         name: 'MK8',
         id: 'docktrailer',
+        vrpName: 'Container Trailer (MK8) (docktrailer)',
         positions: [],
         size: 2500,
         fee: 0,
@@ -11269,6 +11276,7 @@ export const VEHICLE_STORAGES: Record<string, Storage> = {
     trailers2: {
         name: 'MK9',
         id: 'trailers2',
+        vrpName: 'Refridgerated Trailer (MK9) (trailers2)',
         positions: [],
         size: 2750,
         fee: 0,

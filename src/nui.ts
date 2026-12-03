@@ -7,6 +7,10 @@ import { scheduleRefresh } from './index.js';
 
 const USER_CUSTOM_LOCATION = LOCATIONS.find((location) => location.name === 'Custom Recipes');
 
+function matchesMenuOption(choice: [string, string] | undefined, action: string) {
+    return choice?.[0]?.replace(/(<.+?>)|(&#.+?;)/g, '') === action;
+}
+
 function generateNuiExecuteActionsData(actions: { item: Item; amount: number; storage: string }[]) {
     const executionActions = [];
     for (const { item, amount, storage } of actions) {
@@ -404,17 +408,13 @@ async function executeActions(
                 await sleepUntil(
                     () =>
                         cache.menu_open &&
-                        (cache.menu_choices ?? []).findIndex(
-                            (a: [string, string]) => (a ?? [])[0]?.replace(/(<.+?>)|(&#.+?;)/g, '') === action
-                        ) !== -1,
+                        (cache.menu_choices ?? []).findIndex((a: [string, string]) => matchesMenuOption(a, action)) !== -1,
                     NUI_RETRIES,
                     NUI_TIMEOUT,
                     `Could not find option '${action}' in menu, exiting...`
                 );
 
-                const option = cache.menu_choices.find(
-                    (a: [string, string]) => a[0].replace(/(<.+?>)|(&#.+?;)/g, '') === action
-                )[0];
+                const option = cache.menu_choices.find((a: [string, string]) => matchesMenuOption(a, action))[0];
 
                 await submitMenu(option, mod);
             }
