@@ -357,8 +357,7 @@ window.addEventListener('message', ({ data: eventData }) => {
 
         for (const [key, value] of Object.entries(data)) {
             if (key === 'menu_choices') {
-                state.cache[key] = JSON.parse((value as string) ?? '[]');
-            } else {
+                state.cache[key] = JSON.parse((value as string) ?? '[]');            } else {
                 state.cache[key] = value;
             }
         }
